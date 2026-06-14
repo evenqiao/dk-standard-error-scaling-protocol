@@ -1,0 +1,33 @@
+# Private or restricted data files - do not upload to GitHub
+*.dta
+*.xlsx
+*.xls
+*.csv
+*.zip
+*.rar
+*.7z
+
+# Local/private data folders
+raw_data/
+private_data/
+restricted_data/
+confidential_data/
+data_private/
+
+# Local outputs that may contain private information
+logs/
+temp/
+.tmp/
+cache/
+__pycache__/
+*.log
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Keep public demonstration files only if intentionally included
+# If you want to upload simulated examples, place them in simulated_data/
+# and explicitly check them before committing.
